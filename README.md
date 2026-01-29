@@ -38,7 +38,7 @@ It helps ensure your personal/portfolio site is inclusive, screen-reader friendl
 
 Scope
 
-Semantic HTML (<header>, <main>, <nav>, <footer>, <section>, <article>, etc.)
+- Semantic HTML (`<header>`, `<main>`, `<nav>`, `<footer>`, `<section>`, `<article>`, etc.)
 Proper heading hierarchy with no levels skipped
 Responsible use of ARIA roles, labels, and properties
 Keyboard operability (Tab, Enter, Space, arrow keys, visible focus styles)
