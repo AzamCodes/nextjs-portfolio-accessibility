@@ -28,66 +28,65 @@ Accessibility-focused AI agent skill for Next.js portfolio websites. Works with 
 
 ```bash
 npx skills add azamcodes-nextjs-portfolio-accessibility
-
+```
 
 Description
+This skill gives precise, Next.js-portfolio-specific accessibility guidance.
+It helps ensure your personal/portfolio site is inclusive, screen-reader friendly, keyboard navigable, and WCAG 2.1 AA compliant.
 
-This skill provides domain-specific guidance for accessibility on Next.js portfolio websites. It ensures that all pages are usable for people with disabilities and conform to accessibility best practices, improving usability, inclusivity, and compliance with WCAG standards.
+---
 
 Scope
 
-Semantic HTML elements for structure
+Semantic HTML (<header>, <main>, <nav>, <footer>, <section>, <article>, etc.)
+Proper heading hierarchy with no levels skipped
+Responsible use of ARIA roles, labels, and properties
+Keyboard operability (Tab, Enter, Space, arrow keys, visible focus styles)
+Sufficient color contrast ratios
 
-Correct heading hierarchy (h1 → h2 → h3 etc.)
+Compatible with: Antigravity, Cursor, Claude, Gemini CLI, OpenCode, Codex, etc.
 
-ARIA attributes for interactive or dynamic elements
+---
 
-Keyboard navigation for buttons, links, forms, and menus
+Rules / Recommendations
 
-Color contrast and visual accessibility checks
+Always prefer semantic HTML over generic <div> / <span>
+Headings must be used in strict descending order (no h3 before h2, etc.)
+Use ARIA only when semantic HTML alone is not enough
+All buttons, links, menus, modals, and form controls must be keyboard reachable & operable
+Minimum contrast: 4.5:1 for normal text, 3:1 for large text (WCAG AA)
 
-Works with Antigravity, Cursor, Claude, Gemini CLI, OpenCode, Codex, or any Agent Skill-supporting system
-
-Rules
-
-Use semantic HTML tags (<header>, <main>, <footer>, <nav>, etc.)
-
-Ensure headings follow a logical order without skipping levels
-
-Add ARIA attributes to interactive elements as needed
-
-Ensure all interactive elements can be used via keyboard
-
-Maintain sufficient color contrast between text and background
+---
 
 Non-Goals
 
-Does not create visual design or branding
+Visual styling, themes, or design systems
+Writing bio, project descriptions, or marketing text
+Lighthouse performance, SEO, or Core Web Vitals improvements
 
-Does not write copy or marketing content
+---
 
-Does not optimize performance or SEO
+Example Prompt & Expected Output
+You can say:
+Using the Next.js Portfolio Accessibility Best Practices skill, audit my site for accessibility issues and suggest fixes.
+What you’ll typically get back:
 
-Example Usage
+Confirmation/correction of heading structure
+List of interactive elements missing keyboard support
+ARIA usage review (helpful vs unnecessary)
+Color contrast failures with specific recommendations
+File-by-file code suggestions or quick fixes
 
-Prompt:
-
-Check and enforce accessibility on my Next.js portfolio website using the installed Next.js Portfolio Accessibility Best Practices skill.
-
-
-Expected Output:
-
-Headings structured correctly and logically
-
-All interactive elements are keyboard accessible
-
-Correct ARIA attributes applied
-
-Color contrast meets accessibility standards
-
-Recommendations for improvements or corrections
+---
 
 Contribution
+Love to have your help!
 
-PRs, suggestions, and issue reports are welcome.
-https://github.com/azamcodes/nextjs-portfolio-accessibility
+⭐ Star the repo if you find it useful
+🐛 Report bugs or missing checks
+💡 Suggest new rules or improvements
+🔧 Submit pull requests
+
+→ Issues
+→ Pull requests
+Repository: https://github.com/azamcodes/nextjs-portfolio-accessibility
